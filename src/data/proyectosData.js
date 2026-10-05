@@ -13,7 +13,7 @@ export default [
     link: "https://www.behance.net/gallery/236290713/Diseno-UIUX-de-una-cafeteria",
     
     tecnologias: [
-      { nombre: "figma", icono: "/iconos/figma.png" }
+      { nombre: "Figma", icono: "/iconos/figma.png" }
     ],
     
     galeria: [
@@ -36,7 +36,7 @@ export default [
     imagen: "/proyectos/ProyectoTecSistemas1.webp",
     link: "https://www.behance.net/gallery/239305545/Landing-page-Tecnm-sistemas",
     tecnologias: [
-      { nombre: "figma", icono: "/iconos/figma.png" }
+      { nombre: "Figma", icono: "/iconos/figma.png" }
     ],
      galeria: [
     "/proyectos/ProTec1.webp",
@@ -74,7 +74,7 @@ export default [
     imagen: "/proyectos/ProyectoItalika1.webp",
     link: "https://github.com/Daniel-Garrido/Compilador_A2",
     tecnologias: [
-      { nombre: "java", icono: "/iconos/java.png" }
+      { nombre: "Java", icono: "/iconos/java.png" }
     ],
     galeria: [
     "/proyectos/ProyectoItalika1.webp",
@@ -93,9 +93,9 @@ export default [
     link: "",
     tecnologias: [
       "html5", "css3", "js", "vuejs",
-      { nombre: "java", icono: "/iconos/java.png" },
-      { nombre: "sprin", icono: "/iconos/springBoot.png" },
-      { nombre: "sql", icono: "/iconos/sql.png" }
+      { nombre: "Java", icono: "/iconos/java.png" },
+      { nombre: "Spring Boot", icono: "/iconos/springBoot.png" },
+      { nombre: "MySQL", icono: "/iconos/sql.png" }
     ],
 
     galeria: [

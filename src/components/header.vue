@@ -15,8 +15,8 @@ const links = [
   { id: 'sobre-mi', label: 'Sobre mí' },
   { id: 'proyectos', label: 'Proyectos' },
   { id: 'habilidades', label: 'Habilidades' },
-  { id: 'contacto', label: 'Contacto' },
   { id: 'certificados', label: 'Certificados' },
+  { id: 'contacto', label: 'Contacto' },
 ];
 
 //---------modo oscuro (data-bs-theme de Bootstrap 5.3)-------------------
