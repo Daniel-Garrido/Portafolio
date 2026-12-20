@@ -434,7 +434,6 @@ onUnmounted(() => {
 }
 
 .menu-movil__pref:hover {
-  border-color: var(--color-secundario);
   color: var(--color-secundario);
 }
 

@@ -204,17 +204,11 @@ const jobs: Job[] = [
 }
 
 .timeline-item:hover .experiencia-card {
-  border-color: var(--color-secundario);
   box-shadow: var(--sombra-card);
   transform: translateY(-3px);
 }
 
-.timeline-item:hover .experiencia-card::before {
-  border-color: var(--color-secundario);
-}
-
 .timeline-item:hover .timeline-marker {
-  border-color: var(--color-secundario);
   transform: scale(1.06);
 }
 

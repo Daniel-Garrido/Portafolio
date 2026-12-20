@@ -116,7 +116,6 @@ import certificados from '../data/certificadosData.js'
 }
 
 .certificado-card:hover {
-  border-color: var(--color-secundario);
   box-shadow: var(--sombra-card);
   transform: translateY(-3px);
 }

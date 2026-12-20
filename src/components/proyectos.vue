@@ -251,7 +251,6 @@ const abrirModal = (proyecto) => {
 }
 
 .proyecto-card:hover {
-  border-color: var(--color-secundario);
   box-shadow: var(--sombra-card);
   transform: translateY(-4px);
 }

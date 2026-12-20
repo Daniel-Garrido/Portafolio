@@ -14,6 +14,16 @@
 
 export default [
   {
+    titulo: 'Vibe Coding: De forma responsable',
+    emisor: 'DevTalles',
+    detalle: 'Fernando Herrera',
+    fecha: 'Octubre 2026',
+    imagen: '/certificados/devtalles-vibe-coding.jpg',
+    url: '/certificados/devtalles-vibe-coding.pdf',
+    credencialId: 'rtwcsjde4z',
+    habilidades: ['Vibe Coding', 'IA aplicada al desarrollo', 'Buenas prácticas'],
+  },
+  {
     titulo: 'n8n + MCP: Automatización y agentes de IA inteligentes',
     emisor: 'Udemy',
     detalle: 'Fernando Herrera · DevTalles',

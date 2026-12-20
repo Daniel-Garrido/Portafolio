@@ -17,14 +17,6 @@ const datos = [
   { icono: 'fa-solid fa-location-dot', titulo: 'Ubicación', valor: 'Mérida, Yucatán', detalle: 'Disponible para trabajo remoto' },
   { icono: 'fa-solid fa-language', titulo: 'Idiomas', valor: 'Español nativo', detalle: 'Inglés técnico (B1)' },
 ]
-
-// Lo que caracteriza mi forma de trabajar
-const valores = [
-  { icono: 'fa-solid fa-mobile-screen', texto: 'Diseño responsivo' },
-  { icono: 'fa-solid fa-gauge-high', texto: 'Rendimiento' },
-  { icono: 'fa-solid fa-magnifying-glass-chart', texto: 'SEO on-page' },
-  { icono: 'fa-solid fa-seedling', texto: 'Aprendizaje constante' },
-]
 </script>
 
 <template>
@@ -40,30 +32,18 @@ const valores = [
         </p>
       </header>
 
-      <div class="row g-4 g-lg-5 align-items-stretch">
+      <div class="row g-4 g-lg-5 align-items-stretch ">
 
         <!-- columna de texto -->
         <div class="col-lg-7">
-          <article class="sobre-mi-card h-100" data-aos="fade-up">
 
-            <span class="sobre-mi-etiqueta">
-              <i class="fa-solid fa-user" aria-hidden="true"></i>
-              Daniel Garrido
-            </span>
+          <article class="sobre-mi-card h-100" data-aos="fade-up">
 
             <h3 class="sobre-mi-card__titulo">
               Construyo experiencias web <span class="span-content">claras, rápidas y funcionales</span>
             </h3>
 
             <p v-for="(parrafo, i) in parrafos" :key="i" class="sobre-mi-card__texto" v-html="highlight(parrafo)"></p>
-
-            <!-- valores / forma de trabajar -->
-            <ul class="sobre-mi-valores" aria-label="Forma de trabajar">
-              <li v-for="valor in valores" :key="valor.texto" class="sobre-mi-valor">
-                <i :class="valor.icono" aria-hidden="true"></i>
-                {{ valor.texto }}
-              </li>
-            </ul>
 
             <!-- botones de accion -->
             <div class="sobre-mi-acciones">
@@ -158,37 +138,9 @@ section {
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* brillo decorativo en la esquina */
-.sobre-mi-card::before {
-  content: '';
-  position: absolute;
-  top: -25%;
-  right: -25%;
-  width: 55%;
-  aspect-ratio: 1 / 1;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(15, 151, 247, 0.18), transparent 70%);
-  pointer-events: none;
-}
 
 .sobre-mi-card:hover {
-  border-color: var(--color-secundario);
   box-shadow: var(--sombra-card);
-}
-
-.sobre-mi-etiqueta {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  max-width: 100%;
-  margin-bottom: 1rem;
-  padding: 6px 14px;
-  border-radius: 999px;
-  border: 1px solid rgba(15, 151, 247, 0.35);
-  background-color: rgba(15, 151, 247, 0.08);
-  color: var(--color-secundario);
-  font-size: 0.85rem;
-  font-weight: 600;
 }
 
 .sobre-mi-card__titulo {
@@ -214,37 +166,9 @@ section {
   color: var(--bs-emphasis-color);
 }
 
-/* =========== Valores ================= */
-.sobre-mi-valores {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
-  width: 100%;
-  margin: 1.5rem 0;
-  padding: 0;
-  list-style: none;
-}
-
-.sobre-mi-valor {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 6%;
-  border-radius: 12px;
-  background-color: var(--color-superficie-alt);
-  color: var(--bs-emphasis-color);
-  font-size: 0.95rem;
-  font-weight: 500;
-}
-
-.sobre-mi-valor i {
-  color: var(--color-secundario);
-  width: 10%;
-  text-align: center;
-}
-
 /* =========== Botones ================= */
 .sobre-mi-acciones {
+  margin-top: 1.5rem;
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
@@ -291,7 +215,6 @@ section {
 }
 
 .dato-card:hover {
-  border-color: var(--color-secundario);
   box-shadow: var(--sombra-card);
   transform: translateY(-3px);
 }
@@ -396,7 +319,6 @@ section {
     font-size: 14px;
   }
 
-  .sobre-mi-valores,
   .sobre-mi-datos {
     grid-template-columns: 1fr;
   }

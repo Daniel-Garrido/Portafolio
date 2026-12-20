@@ -343,7 +343,6 @@ const sendEmail = async () => {
 
 .contacto-red:hover,
 .contacto-red:focus-visible {
-  border-color: var(--color-secundario);
   color: var(--color-secundario);
 }
 

@@ -315,7 +315,6 @@ const estiloTech = (t) => ({
 }
 
 .tech-card:hover {
-  border-color: var(--color-actual);
   box-shadow: var(--sombra-card);
   transform: translateY(-4px);
 }
